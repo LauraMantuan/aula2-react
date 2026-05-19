@@ -1,0 +1,43 @@
+.titulo-principal{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: blanchedalmond;
+    font-size: 36px;
+    background-color: chocolate;
+    padding: 20px;
+    text-align: center;
+}
+
+.subtitulo{
+    font-family: cursive;
+    color: blanchedalmond;
+    font-size: 24px;
+    padding: 10px;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.paragrafo{
+    font-family: 'Arial', sans-serif;
+    color: black;
+    font-size: 18px;
+    padding: 10px;
+    text-align: justify;
+    background-color: lightgray;
+    text-indent: 30px;
+}
+
+.imagem-titulo{
+    width: 250px;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+
+.imagem-titulo:hover{
+  width: 270px;
+}

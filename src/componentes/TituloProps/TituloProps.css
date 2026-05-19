@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+hr{
+    margin: 10px ;
+    background-color: chocolate;
+    width: 100%;
+    height: 5px;
+}
+
+.paragrafo-props{
+    font-size: 18px;
+}

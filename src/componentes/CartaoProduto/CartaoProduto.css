@@ -1,0 +1,5 @@
+.cards{
+    display: flex;
+    gap: 75px;
+    margin-top: 20px;
+}
